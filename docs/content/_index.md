@@ -24,6 +24,14 @@ A Nextcloud first gallery app build with Flutter and the great Nextcloud Neon fr
   alt="Get it on Google Play"
   link="https://play.google.com/store/apps/details?id=com.github.vauvenal5.yaga"
   width="250"
+  class="store-badge"
+>}}
+{{< figure
+  src="images/badges/GetItOnFDroid_Badge.svg"
+  alt="Get it on F-Droid"
+  link="https://f-droid.org/packages/com.github.vauvenal5.yaga"
+  width="250"
+  class="store-badge"
 >}}
 
 {{< cards cols="2" >}}

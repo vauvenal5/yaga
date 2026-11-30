@@ -34,6 +34,7 @@ These settings are account-specific, so each Nextcloud account can use a differe
 
 - **Cache Images** controls whether Photos keeps image data in the local cache for reuse. It is enabled by default.
 - **Focus View Scanning** controls whether Focus scans only the selected folder, includes its subfolders, or asks each time you open Focus. It is disabled by default, so Focus starts with the selected folder only.
+- **Preview Shape** controls the shape of image previews in the Photos timeline and Focus. **Square** crops previews to squares, **Consistent photo shapes** uses a consistent 4:3 landscape or 3:4 portrait shape, and **Natural photo shape** preserves each image's aspect ratio. Consistent photo shapes is the default.
 
 Media Folder Scanning and Focus View Scanning are separate. Changing one does not change the other.
 

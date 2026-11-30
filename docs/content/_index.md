@@ -47,5 +47,11 @@ A Nextcloud first gallery app build with Flutter and the great Nextcloud Neon fr
     subtitle="Configure Photos, Files, appearance, and accounts."
     icon="cog"
   >}}
+  {{< card
+    link="/yaga/docs/faq/"
+    title="FAQ"
+    subtitle="Find answers to common app and development questions."
+    icon="question-mark-circle"
+  >}}
 {{< /cards >}}
 {{< /hextra/hero-container >}}

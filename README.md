@@ -4,6 +4,9 @@ Nextcloud Yaga - A Nextcloud first gallery app for Android.
 [<img src="docs/static/images/badges/GetItOnGooglePlay_Badge_Web_color_English.svg"
 alt="Get it on Google Play"
 height="80">](https://play.google.com/store/apps/details?id=com.github.vauvenal5.yaga)
+[<img src="docs/static/images/badges/GetItOnFDroid_Badge.svg"
+alt="Get it on F-Droid"
+height="80">](https://f-droid.org/packages/com.github.vauvenal5.yaga)
 
 ## Welcome to the new Nextcloud Yaga app! 
 

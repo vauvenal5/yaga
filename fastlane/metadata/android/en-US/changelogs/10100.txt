@@ -1,0 +1,2 @@
+🔥 Highlights
+- feat(gallery): allow for different preview shapes

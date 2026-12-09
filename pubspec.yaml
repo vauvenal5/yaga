@@ -35,12 +35,12 @@ dependencies:
     git:
       url: https://github.com/vauvenal5/neon
       path: packages/neon_framework
-      ref: c6d1acf1767e57e853574b226bd0abb2cc29e504
+      ref: 3517e7a8d668853d6243cdb6ccea66a8187479ac
   photos_app:
     git:
       url: https://github.com/vauvenal5/neon
       path: packages/neon_framework/packages/photos_app
-      ref: c6d1acf1767e57e853574b226bd0abb2cc29e504
+      ref: 3517e7a8d668853d6243cdb6ccea66a8187479ac
   vector_graphics: any
 
 dev_dependencies:
@@ -57,7 +57,7 @@ dev_dependencies:
     git:
       url: https://github.com/vauvenal5/neon
       path: packages/neon_lints
-      ref: c6d1acf1767e57e853574b226bd0abb2cc29e504
+      ref: 3517e7a8d668853d6243cdb6ccea66a8187479ac
 
 dependency_overrides:
   share_plus_platform_interface:

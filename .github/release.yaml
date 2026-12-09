@@ -9,9 +9,9 @@ changelog:
     - title: 🐞 Fixed bugs
       labels:
         - bug
-    - title: 🧹 Updated dependencies
+    - title: 🧹 Chores and maintenance
       labels:
-        - dependencies
+        - chore
     - title: 📄 Improved documentation
       labels:
         - documentation

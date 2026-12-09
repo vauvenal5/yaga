@@ -1,0 +1,5 @@
+🌻 New features and other improvements
+- feat(favorites): introduce favorites view
+- feat(navigation): allow tab selection to survive account switch
+🐞 Fixed bugs
+- fix(navigation): improve scroll and tab navigation behavior

@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.2.1+10201
+version: 1.2.2+10202
 
 environment:
   sdk: ^3.8.1
@@ -35,12 +35,12 @@ dependencies:
     git:
       url: https://github.com/vauvenal5/neon
       path: packages/neon_framework
-      ref: bba992d442e9ec17cb5a77d928ae2eb93f38556f
+      ref: 13281dc7db769834da58fbdb0f0e37237d5bf44f
   photos_app:
     git:
       url: https://github.com/vauvenal5/neon
       path: packages/neon_framework/packages/photos_app
-      ref: bba992d442e9ec17cb5a77d928ae2eb93f38556f
+      ref: 13281dc7db769834da58fbdb0f0e37237d5bf44f
   vector_graphics: any
 
 dev_dependencies:
@@ -57,7 +57,7 @@ dev_dependencies:
     git:
       url: https://github.com/vauvenal5/neon
       path: packages/neon_lints
-      ref: bba992d442e9ec17cb5a77d928ae2eb93f38556f
+      ref: 13281dc7db769834da58fbdb0f0e37237d5bf44f
 
 dependency_overrides:
   share_plus_platform_interface:

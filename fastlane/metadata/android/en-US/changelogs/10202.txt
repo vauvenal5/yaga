@@ -2,3 +2,4 @@
 - feat(sort): add quick access button for sort order
 🐞 Fixed bugs
 - fix(navigation): breadcrumbs stay on top
+- fix(previews): take pixel ratio into account for previews
